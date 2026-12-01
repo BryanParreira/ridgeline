@@ -29,6 +29,9 @@ export default function Hero({ projectCount }: { projectCount: number }) {
         </div>
 
         <h1>
+          <span className="ax-kicker rise" style={d(0.02)}>
+            Roofing contractor in Austin, MN
+          </span>{" "}
           {lines.map((l, n) => (
             <span className="ax-line" key={l}>
               <span style={d(0.05 + n * 0.1)}>{l}</span>

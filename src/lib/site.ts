@@ -12,7 +12,7 @@ export const businessId = `${SITE_URL}/#business`;
 export const websiteId = `${SITE_URL}/#website`;
 
 // Bump when page content meaningfully changes; feeds sitemap <lastmod> (Google ignores lastmod that changes every build).
-export const CONTENT_UPDATED = new Date("2026-11-11");
+export const CONTENT_UPDATED = new Date("2026-11-30");
 
 export const OG_IMAGE = { url: "/og.jpg", width: 1200, height: 630, alt: "RidgeLine Roofing, Austin MN roofing contractor" };
 
@@ -113,7 +113,7 @@ export const businessSchema = {
     },
   ],
   founder: { "@type": "Person", name: company.owner.name, jobTitle: company.owner.title },
-  sameAs: [company.social.facebook],
+  sameAs: [company.social.facebook, "https://business.austincoc.com/list/member/ridgeline-roofing-12728"],
 };
 
 export const websiteSchema = {

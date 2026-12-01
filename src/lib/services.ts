@@ -23,7 +23,7 @@ export const servicePages: ServicePage[] = [
     slug: "residential-roofing",
     group: "residential",
     label: "Residential Roofing",
-    metaTitle: "Residential Roofing in Austin & Southern MN | RidgeLine Roofing",
+    metaTitle: "Residential Roofing in Austin, MN | RidgeLine Roofing",
     metaDescription:
       "Shingle and metal roof replacements, inspections, and repairs for southern Minnesota homes. 20+ years experience. Call (507) 440-8756.",
     eyebrow: "Residential",
@@ -65,13 +65,54 @@ export const servicePages: ServicePage[] = [
         a: "We primarily install CertainTeed Landmark, Landmark PRO and ClimateFlex architectural shingles, and we can source other major brands on request.",
       },
     ],
-    related: ["residential-roofing-replacement", "residential-roofing-inspections", "shingle-roofing", "metal-roofing"],
+    related: ["roof-repair", "residential-roofing-replacement", "residential-roofing-inspections", "shingle-roofing", "metal-roofing"],
+  },
+  {
+    slug: "roof-repair",
+    group: "residential",
+    label: "Roof Repair",
+    metaTitle: "Roof Repair & Leak Detection in Austin, MN | RidgeLine Roofing",
+    metaDescription:
+      "Roof leak detection and repair in Austin, MN: missing shingles, flashing and storm damage. Free inspection and written quote. Call (507) 440-8756.",
+    eyebrow: "Residential · Repair",
+    h1: "Roof repair and leak detection in Austin, MN",
+    image: images.residential,
+    intro:
+      "A small leak can soak insulation, drywall and decking long before it shows on your ceiling. RidgeLine Roofing finds where the water is getting in, shows you photos, and tells you honestly whether a repair will solve it.",
+    sections: [
+      {
+        h2: "Common roof problems we repair",
+        body: [
+          "Missing, cracked or lifted shingles, failed flashing around chimneys, walls and skylights, worn pipe boots, leaking valleys, and damage from hail, wind or fallen branches are frequent causes of leaks on southern Minnesota homes.",
+          "Ice dams add another one each winter, when meltwater backs up under the shingles near the eaves. We look at the roof and the attic conditions that feed the problem.",
+        ],
+      },
+      {
+        h2: "Repair or replacement?",
+        body: [
+          "It depends on the age of the roof, how widespread the damage is and how many layers it already has. If a targeted repair will give you more good years, that is what we recommend. If it will not, we explain why before you spend anything.",
+          "For storm damage, we photograph what we find and can work directly with your insurance company.",
+        ],
+      },
+    ],
+    checks: ["Leak detection", "Shingle replacement", "Flashing repairs", "Pipe boot & vent seals", "Storm & hail damage", "Emergency tarping"],
+    faqs: [
+      {
+        q: "What should I do if my roof is leaking right now?",
+        a: "Move belongings out of the way, catch the water, stay off the roof and call us at (507) 440-8756. We offer 24/7 emergency service for storm damage.",
+      },
+      {
+        q: "Can you repair just part of my roof?",
+        a: "Often, yes. It depends on the roof's age and condition. We inspect it first and show you photos before recommending a repair or a replacement.",
+      },
+    ],
+    related: ["residential-roofing-inspections", "storm-repairs", "residential-roofing-replacement"],
   },
   {
     slug: "residential-roofing-replacement",
     group: "residential",
     label: "Roof Replacement",
-    metaTitle: "Roof Replacement in Austin, MN & Nearby | RidgeLine Roofing",
+    metaTitle: "Roof Replacement in Austin, MN | RidgeLine Roofing",
     metaDescription:
       "Full residential roof replacement with clean tear-off, premium shingles or metal, and a one-to-two day install. Serving southern MN. Call (507) 440-8756.",
     eyebrow: "Residential · Replacement",
@@ -119,7 +160,7 @@ export const servicePages: ServicePage[] = [
     slug: "residential-roofing-inspections",
     group: "residential",
     label: "Roof Inspections",
-    metaTitle: "Roof Inspections in Austin & Southern MN | RidgeLine Roofing",
+    metaTitle: "Roof Inspections in Austin, MN | RidgeLine Roofing",
     metaDescription:
       "Thorough residential roof inspections with photo documentation for storm damage, insurance claims, and home sales. Call RidgeLine Roofing at (507) 440-8756.",
     eyebrow: "Residential · Inspections",
@@ -165,7 +206,7 @@ export const servicePages: ServicePage[] = [
     slug: "shingle-roofing",
     group: "residential",
     label: "Shingle Roofing",
-    metaTitle: "Shingle Roofing Installation in Southern MN | RidgeLine Roofing",
+    metaTitle: "Shingle Roofing in Austin, MN | RidgeLine Roofing",
     metaDescription:
       "CertainTeed Landmark architectural shingle installation and replacement in Austin, Albert Lea, Rochester & Owatonna, MN. Call (507) 440-8756.",
     eyebrow: "Residential · Shingle",
@@ -212,7 +253,7 @@ export const servicePages: ServicePage[] = [
     slug: "metal-roofing",
     group: "residential",
     label: "Metal Roofing",
-    metaTitle: "Metal Roofing Installation in Southern MN | RidgeLine Roofing",
+    metaTitle: "Metal Roofing in Austin, MN | RidgeLine Roofing",
     metaDescription:
       "Standing-seam and exposed-fastener metal roofs for homes, barns and outbuildings across southern Minnesota. Long-lasting and snow-shedding. Call (507) 440-8756.",
     eyebrow: "Residential · Metal",
@@ -251,7 +292,7 @@ export const servicePages: ServicePage[] = [
     slug: "commercial-roofing",
     group: "commercial",
     label: "Commercial Roofing",
-    metaTitle: "Commercial Roofing in Southern MN | TPO & EPDM | RidgeLine",
+    metaTitle: "Commercial Roofing in Austin, MN | TPO & EPDM | RidgeLine",
     metaDescription:
       "Commercial TPO and EPDM rubber roof installation and repair for southern Minnesota businesses. Minimal disruption, clear pricing. Call (507) 440-8756.",
     eyebrow: "Commercial",
@@ -291,7 +332,7 @@ export const servicePages: ServicePage[] = [
     slug: "commercial-tpo-roofing-installation",
     group: "commercial",
     label: "TPO Installation",
-    metaTitle: "Commercial TPO Roofing Installation in MN | RidgeLine Roofing",
+    metaTitle: "TPO Roofing in Austin, MN | RidgeLine Roofing",
     metaDescription:
       "Energy-efficient TPO roof installation for commercial and low-slope buildings in southern Minnesota. Heat-welded seams, reflective membrane. Call (507) 440-8756.",
     eyebrow: "Commercial · TPO",
@@ -327,7 +368,7 @@ export const servicePages: ServicePage[] = [
     slug: "commercial-rubber-roofing-installation",
     group: "commercial",
     label: "Rubber (EPDM) Installation",
-    metaTitle: "Commercial Rubber (EPDM) Roofing in MN | RidgeLine Roofing",
+    metaTitle: "EPDM Rubber Roofing in Austin, MN | RidgeLine Roofing",
     metaDescription:
       "EPDM rubber roof installation for commercial and low-slope buildings across southern Minnesota. Flexible, durable, cold-weather proven. Call (507) 440-8756.",
     eyebrow: "Commercial · EPDM",
@@ -360,7 +401,7 @@ export const servicePages: ServicePage[] = [
     slug: "commercial-roofing-repairs",
     group: "commercial",
     label: "Commercial Repairs",
-    metaTitle: "Commercial Roof Repair in Southern MN | RidgeLine Roofing",
+    metaTitle: "Commercial Roof Repair in Austin, MN | RidgeLine Roofing",
     metaDescription:
       "Fast commercial roof leak repair for TPO, EPDM and flat roofs in Austin, Rochester, Albert Lea & Owatonna, MN. Call RidgeLine at (507) 440-8756.",
     eyebrow: "Commercial · Repairs",
@@ -393,7 +434,7 @@ export const servicePages: ServicePage[] = [
     slug: "storm-repairs",
     group: "storm",
     label: "Storm Repairs",
-    metaTitle: "Storm & Hail Damage Roof Repair | 24/7 | RidgeLine Roofing MN",
+    metaTitle: "Storm Damage Roof Repair in Austin, MN | RidgeLine Roofing",
     metaDescription:
       "24/7 emergency storm and hail damage roof repair in southern Minnesota. We work directly with your insurance company. Call (507) 440-8756 now.",
     eyebrow: "Storm Repairs · 24/7",

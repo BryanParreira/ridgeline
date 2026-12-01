@@ -18,11 +18,11 @@ const sans = Inter({ subsets: ["latin"], variable: "--font-sans" });
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "RidgeLine Roofing | Roofing Contractor in Austin, MN & Southern Minnesota",
+    default: "Roofing Contractor in Austin, MN | RidgeLine Roofing",
     template: "%s",
   },
   description:
-    "Locally owned roofing contractor in Austin, MN. Residential, commercial and storm-damage roofing for Albert Lea, Rochester, Owatonna, Waseca and north Iowa. 20+ years experience. Call (507) 440-8756.",
+    "Austin, MN roofing contractor for roof repair, replacement, storm damage and commercial roofs. Locally owned, free inspections. Call (507) 440-8756.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "RidgeLine Roofing | Roofing Contractor in Austin, MN & Southern Minnesota",
+    title: "Roofing Contractor in Austin, MN | RidgeLine Roofing",
     description: "Locally owned residential, commercial and storm-damage roofing in Austin, MN. 20+ years. Free inspections. Call (507) 440-8756.",
     images: ["/og.jpg"],
   },
