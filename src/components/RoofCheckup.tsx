@@ -150,12 +150,12 @@ export default function RoofCheckup() {
             {status === "done" ? (
               <p className="q-done-note"><CheckCircle2 size={18} /> Thanks, {lead.name.split(" ")[0] || "neighbor"}. We&apos;ll call to set up your free inspection.</p>
             ) : (
-              <form onSubmit={send}>
+              <form onSubmit={send} {...{ toolname: "request_free_roof_inspection", tooldescription: "Request a free roof inspection and written quote from RidgeLine Roofing in Austin, MN. The business calls back to schedule." }}>
                 <div className="field-row">
-                  <div className="field"><label htmlFor="c-name">Name</label><input id="c-name" required autoComplete="name" value={lead.name} onChange={(e) => setLead({ ...lead, name: e.target.value })} /></div>
-                  <div className="field"><label htmlFor="c-phone">Phone</label><input id="c-phone" required type="tel" autoComplete="tel" value={lead.phone} onChange={(e) => setLead({ ...lead, phone: e.target.value })} /></div>
+                  <div className="field"><label htmlFor="c-name">Name</label><input id="c-name" name="name" {...{ toolparamdescription: "Customer full name" }} required autoComplete="name" value={lead.name} onChange={(e) => setLead({ ...lead, name: e.target.value })} /></div>
+                  <div className="field"><label htmlFor="c-phone">Phone</label><input id="c-phone" name="phone" {...{ toolparamdescription: "Best callback phone number" }} required type="tel" autoComplete="tel" value={lead.phone} onChange={(e) => setLead({ ...lead, phone: e.target.value })} /></div>
                 </div>
-                <div className="field"><label htmlFor="c-city">City</label><input id="c-city" required autoComplete="address-level2" value={lead.city} onChange={(e) => setLead({ ...lead, city: e.target.value })} /></div>
+                <div className="field"><label htmlFor="c-city">City</label><input id="c-city" name="city" {...{ toolparamdescription: "City where the roof is located" }} required autoComplete="address-level2" value={lead.city} onChange={(e) => setLead({ ...lead, city: e.target.value })} /></div>
                 <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", opacity: 0 }} value={lead.website} onChange={(e) => setLead({ ...lead, website: e.target.value })} />
                 <div className="q-actions">
                   <button type="button" className="link-btn" onClick={() => setStep(2)}><ArrowLeft size={16} /> Back</button>

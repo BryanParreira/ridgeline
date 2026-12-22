@@ -36,6 +36,8 @@ const nextConfig: NextConfig = {
         async headers() {
           const longCache = [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }];
           return [
+            // Agent discovery: point crawlers and AI agents at the sitemap and the llms.txt site summary.
+            { source: "/", headers: [{ key: "Link", value: '</sitemap.xml>; rel="sitemap", </llms.txt>; rel="describedby"; type="text/plain"' }] },
             { source: "/images/:path*", headers: longCache },
             { source: "/brand/:path*", headers: longCache },
           ];

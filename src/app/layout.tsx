@@ -10,6 +10,7 @@ import ScrollProgress from "@/components/ScrollProgress";
 import AnalyticsEvents from "@/components/AnalyticsEvents";
 import PointerFX from "@/components/PointerFX";
 import CookieConsent from "@/components/CookieConsent";
+import WebMcp from "@/components/WebMcp";
 import { SITE_URL, businessSchema, websiteSchema } from "@/lib/site";
 
 const display = Inter_Tight({ subsets: ["latin"], variable: "--font-display", weight: ["500", "600", "700"] });
@@ -67,6 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <MobileCallBar />
         <CookieConsent />
+        <WebMcp />
       </body>
     </html>
   );

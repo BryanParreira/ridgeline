@@ -23,3 +23,10 @@ ErrorDocument 404 /404.html
   ExpiresByType image/svg+xml "access plus 1 month"
   ExpiresByType image/jpeg "access plus 1 month"
 </IfModule>
+
+# Agent discovery (static export only): Link header on the homepage
+<IfModule mod_headers.c>
+  <If "%{REQUEST_URI} == '/' || %{REQUEST_URI} == '/index.html'">
+    Header set Link "</sitemap.xml>; rel=\"sitemap\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  </If>
+</IfModule>
