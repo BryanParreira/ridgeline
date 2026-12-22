@@ -1,7 +1,7 @@
 // Central content store — edit business details here.
 
 // Flip to true once Cory's photo is added (public/images/team/cory-christenson.jpg) to publish /about-us.
-export const aboutPageLive = false;
+export const aboutPageLive = true;
 
 export const company = {
   name: "RidgeLine Roofing",

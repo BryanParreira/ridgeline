@@ -40,9 +40,11 @@ export function pageMeta({
 
 export const businessSchema = {
   "@context": "https://schema.org",
-  "@type": "RoofingContractor",
+  "@type": ["LocalBusiness", "RoofingContractor"],
   "@id": businessId,
   name: company.name,
+  legalName: "RidgeLine Roofing LLC",
+  alternateName: "RidgeLine Roofing Austin MN",
   url: SITE_URL,
   telephone: "+1-507-440-8756",
   image: `${SITE_URL}/og.jpg`,

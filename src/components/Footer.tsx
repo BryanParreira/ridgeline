@@ -86,7 +86,7 @@ export default function Footer() {
                 <Link href="/faqs">FAQs</Link>
               </li>
               <li>
-                <Link href="/contact-us">Get a quote</Link>
+                <Link href="/contact-us">Contact us</Link>
               </li>
             </ul>
           </div>
